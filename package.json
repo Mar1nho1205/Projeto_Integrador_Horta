@@ -1,0 +1,21 @@
+{
+  "name": "projeto_integrador_horta",
+  "version": "1.0.0",
+  "description": "Entrega dia 1 de Dezembro",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mar1nho1205/Projeto_Integrador_Horta.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mar1nho1205/Projeto_Integrador_Horta/issues"
+  },
+  "homepage": "https://github.com/Mar1nho1205/Projeto_Integrador_Horta#readme"
+}
