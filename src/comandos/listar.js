@@ -9,3 +9,7 @@ const listar = (Models, nome, include = []) => async (req, res) =>{
         return res.status(500).json({ erro: `Erro ao listar ${nome}`, detalhes: error.message });
     }
 }
+
+module.exports = {
+
+}
