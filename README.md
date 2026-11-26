@@ -22,8 +22,8 @@ Projeto Integrado do 4º Bimestre (2026) – Curso Técnico em Desenvolvimento d
 ## Como executar
 
 ```bash
-git clone [url-do-repositorio]
-cd [pasta-do-repositorio]
+git clone https://github.com/Mar1nho1205/Projeto_Integrador_Horta.git
+cd Projeto_Integrador_Horta
 npm install
 node app.js
 ```
