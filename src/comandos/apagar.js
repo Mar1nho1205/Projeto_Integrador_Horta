@@ -1,4 +1,4 @@
-const {  } = require('../models');
+const { Canteiro, Colheita, Cultura, Plantio, Tarefa, Usuario, Voluntario } = require('../models');
 
 const apagar = (Model, nome) => async (req, res) => {
     try {
@@ -10,3 +10,7 @@ const apagar = (Model, nome) => async (req, res) => {
         return res.status(500).json({ erro: err.message });
     }
 };
+
+module.exports = {
+
+}

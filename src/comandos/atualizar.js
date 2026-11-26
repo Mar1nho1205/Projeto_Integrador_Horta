@@ -1,4 +1,4 @@
-const {  } = require('../models');
+const { Canteiro, Colheita, Cultura, Plantio, Tarefa, Usuario, Voluntario } = require('../models');
 
 const atualizar = (Model, nome) => async (req, res) => {
     try {
@@ -12,4 +12,8 @@ const atualizar = (Model, nome) => async (req, res) => {
     } catch (error) {
         return res.status(500).json({ erro: `Erro ao atualizar ${nome}`, detalhes: error.message })
     }
+}
+
+module.exports = {
+
 }
