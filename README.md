@@ -8,7 +8,7 @@ Projeto Integrado do 4º Bimestre (2026) – Curso Técnico em Desenvolvimento d
 
 | Integrante | Cadastro principal | Responsável por |
 |---|---|---|
-| Jonatas Nicacio Marinho da Silva | Canteiro | define o padrão de classes, DAOs e exceções usado por todos |
+| Jonatas Nicacio Marinho da Silva | Canteiro | definir o padrão de classes, DAOs e exceções usado por todos |
 | Roberth Batista da Silva | Plantio | tabela, classes, rotas e telas de listagem e cadastro |
 | Marcello Otávio Soares dos Santos | Voluntário | tabela, classes, rotas e telas de listagem e cadastro |
 
