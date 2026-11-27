@@ -15,5 +15,11 @@ const atualizar = (Model, nome) => async (req, res) => {
 }
 
 module.exports = {
-
+    atualizarCanteiro:   atualizar(Canteiro,   'Canteiro'),
+    atualizarColheita:   atualizar(Colheita,   'Colheita'),
+    atualizarCultura:    atualizar(Cultura,    'Cultura'),
+    atualizarPlantio:    atualizar(Plantio,    'Plantio'),
+    atualizarTarefa:     atualizar(Tarefa,     'Tarefa'),
+    atualizarUsuario:    atualizar(Usuario,    'Usuário'),
+    atualizarVoluntario: atualizar(Voluntario, 'Voluntário')
 }
