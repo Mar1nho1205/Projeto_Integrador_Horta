@@ -12,5 +12,11 @@ const apagar = (Model, nome) => async (req, res) => {
 };
 
 module.exports = {
-
+    apagarCanteiro:   apagar(Canteiro,   'Canteiro'),
+    apagarColheita:   apagar(Colheita,   'Colheita'),
+    apagarCultura:    apagar(Cultura,    'Cultura'),
+    apagarPlantio:    apagar(Plantio,    'Plantio'),
+    apagarTarefa:     apagar(Tarefa,     'Tarefa'),
+    apagarUsuario:    apagar(Usuario,    'Usuário'),
+    apagarVoluntario: apagar(Voluntario, 'Voluntário')
 }
