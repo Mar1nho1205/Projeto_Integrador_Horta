@@ -1,4 +1,4 @@
-const { Sequelize } = require('Sequelize');
+const { Sequelize } = require('sequelize');
 const path = require('path');
 
 module.exports = new Sequelize({
