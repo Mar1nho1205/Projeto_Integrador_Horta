@@ -2,9 +2,6 @@
 const express = require('express')
 const sequilize = require('./database')
 
-const express = require("express")
-const sequelize = require('./database')
-
 require('./models')
 
 const app = express()
