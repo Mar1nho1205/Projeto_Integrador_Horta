@@ -11,5 +11,11 @@ const listar = (Models, nome, include = []) => async (req, res) =>{
 }
 
 module.exports = {
-
+    listarCanteiro:   listar(Canteiro,   'Canteiro'),
+    listarColheita:   listar(Colheita,   'Colheita'),
+    listarCultura:    listar(Cultura,    'Cultura'),
+    listarPlantio:    listar(Plantio,    'Plantio'),
+    listarTarefa:     listar(Tarefa,     'Tarefa'),
+    listarUsuario:    listar(Usuario,    'Usuário'),
+    listarVoluntario: listar(Voluntario, 'Voluntário')
 }
