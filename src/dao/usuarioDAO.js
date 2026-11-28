@@ -1,8 +1,11 @@
 const { Usuario } = require('../models');
+const bcrypt = require('bcryptjs');
 
 class UsuarioDAO {
     async criar(dados) {
-        return await Usuario.create(dados);
+        const senhaHash = await bcrypt.hash(dados.senha, 10);
+
+        return await Usuario.create({...dados, senha: senhaHash});
     }
 
     async listar() {
@@ -20,8 +23,14 @@ class UsuarioDAO {
             throw new Error("Usuário com id: " + id + " não foi encontrado")
         }
 
-        return await usuario.update(dados);
-}
+        let dadosNovos = dados
+
+        if (dados.senha) {
+            dadosNovos = {...dados, senha: await bcrypt.hash(dados.senha, 10)}
+        }
+
+        return await usuario.update(dadosNovos);
+    }
 
     async apagar(id) {
         const usuario = await this.buscarPorId(id);
