@@ -8,9 +8,9 @@ Projeto Integrado do 4º Bimestre (2026) – Curso Técnico em Desenvolvimento d
 
 | Integrante | Cadastro principal | Responsável por |
 |---|---|---|
-| Jonatas Nicacio Marinho da Silva | Canteiro | definir o padrão de classes, DAOs e exceções usado por todos |
-| Roberth Batista da Silva | Plantio | tabela, classes, rotas e telas de listagem e cadastro |
-| Marcello Otávio Soares dos Santos | Voluntário | tabela, classes, rotas e telas de listagem e cadastro |
+| Jonatas Nicacio Marinho da Silva | Canteiro | reponsável pordefinir o padrão de classes, DAOs e exceções usado por todos |
+| Roberth Batista da Silva | Plantio | responsável por criar o servidor onde todo o código roda juntamente de suas rotas |
+| Marcello Otávio Soares dos Santos | Voluntário | responsável pela configuração geral e funcionamento do banco de dados |
 
 ## Tecnologias utilizadas
 
