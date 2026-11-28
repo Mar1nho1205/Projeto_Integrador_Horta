@@ -10,4 +10,4 @@
 
 28/11 - Jonatas - Claude - Auxílio na criação dos DAOs, implementação do bcrypt para criação de hashs - Explicação de como funciona os DAOs e criação do CRUD básico para todas as entidades; como usar o bcrypt; arquivos de testes temporários para auxílio.
 
-28/11 - Marcello - Claude - Auxílio na nos relacionamentosm já que não tava entendendo muito bem - Explicando como fazia até como incrimentava nos models; e tbm com ajuda do jonatas para fazer algumas partes
+28/11 - Marcello - Claude - Auxílio na nos relacionamentosm já que não tava entendendo muito bem - Explicando como fazia até como incrimentava nos models; e tbm com ajuda do jonatas para fazer algumas partes.
