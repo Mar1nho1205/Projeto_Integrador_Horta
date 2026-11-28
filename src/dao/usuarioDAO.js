@@ -16,8 +16,8 @@ class UsuarioDAO {
     async atualizar(id, dados) {
         const usuario = await this.buscarPorId(id);
 
-        if (usuario) {
-            throw new Error("Tarefa com id: " + id + " não foi encontrado")
+        if (!usuario) {
+            throw new Error("Usuário com id: " + id + " não foi encontrado")
         }
 
         return await usuario.update(dados);
