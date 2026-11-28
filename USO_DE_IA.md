@@ -5,3 +5,5 @@
 25/11 - Jonatas - Gemini - Auxílio para a criação do DER - Exemplos de DER e aprofundamento do funcionamento de hortas
 
 25/11 - Jonatas - Claude - Criação do README.md
+
+28/11 - Jonatas - Claude - Auxílio na criação dos DAOs, implementação do bcrypt para criação de hashs - Explicação de como funciona os DAOs e criação do CRUD básico para todas as entidades; como usar o bcrypt; arquivos de testes temporários para auxílio.
