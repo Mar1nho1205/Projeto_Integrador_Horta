@@ -6,7 +6,7 @@
 
 25/11 - Jonatas - Claude - Criação do README.md
 
-27/11 - Roberth - Claude - auxxilio na solução de um problema com conflito de versões de arquivos
+27/11 - Roberth - Claude - auxilio na solução de um problema com conflito de versões de arquivos
 
 27/11 - Marcello - Claude - Como utilizar SQLite no projeto - Orientações sobre SQLite. Também tive ajuda do Jonatas para entender a programação e pedi que verificassem se eu estava programando corretamente, mas com a restrição de não fornecer as respostas diretamente
 
