@@ -1,25 +1,21 @@
-const { Canteiro, Colheita, Cultura, Plantio, Tarefa, Usuario, Voluntario } = require('../models');
+const { canteiroDAO, colheitaDAO, culturaDAO, plantioDAO, tarefaDAO, usuarioDAO, voluntarioDAO } = require('../dao'); 
 
-const atualizar = (Model, nome) => async (req, res) => {
+const atualizar = (dao, nome) => async (req, res) => {
     try {
-        const item = await Model.findByPk(req.params.id);
-        if(!item){
-            return res.status(404).json({erro: `${nome} não foi encontrado`})
-        }
-
-        await item.update(req.body);
-        return res.status(200).json({mensage: `${nome} foi atualizado com sucesso!`})
+        await dao.atualizar(req.params.id, req.body);
+    
+        return res.status(200).json({ mensagem: `${nome} foi atualizado com sucesso!`})
     } catch (error) {
         return res.status(500).json({ erro: `Erro ao atualizar ${nome}`, detalhes: error.message })
     }
 }
 
 module.exports = {
-    atualizarCanteiro:   atualizar(Canteiro,   'Canteiro'),
-    atualizarColheita:   atualizar(Colheita,   'Colheita'),
-    atualizarCultura:    atualizar(Cultura,    'Cultura'),
-    atualizarPlantio:    atualizar(Plantio,    'Plantio'),
-    atualizarTarefa:     atualizar(Tarefa,     'Tarefa'),
-    atualizarUsuario:    atualizar(Usuario,    'Usuário'),
-    atualizarVoluntario: atualizar(Voluntario, 'Voluntário')
+    atualizarCanteiro:   atualizar(canteiroDAO,   'Canteiro'),
+    atualizarColheita:   atualizar(colheitaDAO,   'Colheita'),
+    atualizarCultura:    atualizar(culturaDAO,    'Cultura'),
+    atualizarPlantio:    atualizar(plantioDAO,    'Plantio'),
+    atualizarTarefa:     atualizar(tarefaDAO,     'Tarefa'),
+    atualizarUsuario:    atualizar(usuarioDAO,    'Usuário'),
+    atualizarVoluntario: atualizar(voluntarioDAO, 'Voluntário')
 }
