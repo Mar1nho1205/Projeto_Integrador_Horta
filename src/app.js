@@ -1,5 +1,5 @@
 const express = require('express')
-const sequelize = require('./database')
+const sequelize = require('./configBanco/database')
 
 require('./models')
 
