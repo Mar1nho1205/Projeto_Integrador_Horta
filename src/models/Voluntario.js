@@ -1,4 +1,4 @@
-const sequelize = require('../database');
+const sequelize = require('./configBanco/database')
 const { DataTypes } = require('sequelize');
 
 const Voluntario = sequelize.define('Voluntario', {

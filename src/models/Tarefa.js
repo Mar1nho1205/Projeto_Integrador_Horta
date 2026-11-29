@@ -1,7 +1,7 @@
-const sequelize = require('../database');
+const sequelize = require('./configBanco/database')
 const { DataTypes } = require('sequelize');
 
-const Tarefa =  sequelize.define('Tarefa', {
+const Tarefa = sequelize.define('Tarefa', {
     id: {
         type: DataTypes.INTEGER,
         primaryKey: true,
@@ -16,8 +16,8 @@ const Tarefa =  sequelize.define('Tarefa', {
         allowNull: false
     },
     tipo: {
-       type: DataTypes.STRING,
-       allowNull: false 
+        type: DataTypes.STRING,
+        allowNull: false
     },
     status: {
         type: DataTypes.STRING,
