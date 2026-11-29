@@ -1,6 +1,5 @@
-const sequelize = require('./configBanco/database')
+const sequelize = require('../configBanco/database')
 const { DataTypes } = require('sequelize');
-const Plantio = require('./Plantio');
 
 const Colheita = sequelize.define('Colheita', {
     id: {
@@ -29,11 +28,6 @@ const Colheita = sequelize.define('Colheita', {
         type: DataTypes.BOOLEAN,
         defaultValue: false
     },
-});
-
-Colheita.belongsTo(Plantio, {
-    foreignKey: 'id_plantio',
-    allowNull: false
 });
 
 module.exports = Colheita;

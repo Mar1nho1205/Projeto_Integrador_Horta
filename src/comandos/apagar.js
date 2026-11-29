@@ -1,10 +1,8 @@
-const { Canteiro, Colheita, Cultura, Plantio, Tarefa, Usuario, Voluntario } = require('../models');
+const { canteiroDAO, colheitaDAO, culturaDAO, plantioDAO, tarefaDAO, usuarioDAO, voluntarioDAO } = require('../dao'); 
 
-const apagar = (Model, nome) => async (req, res) => {
+const apagar = (dao, nome) => async (req, res) => {
     try {
-        const item = await Model.findByPk(req.params.id);
-        if (!item) return res.status(404).json({ erro: `${nome} não encontrado` });
-        await item.destroy();
+        await dao.apagar(req.params.id);
         return res.status(200).json({ mensagem: `${nome} apagado com sucesso` });
     } catch (err) {
         return res.status(500).json({ erro: err.message });
@@ -12,11 +10,11 @@ const apagar = (Model, nome) => async (req, res) => {
 };
 
 module.exports = {
-    apagarCanteiro:   apagar(Canteiro,   'Canteiro'),
-    apagarColheita:   apagar(Colheita,   'Colheita'),
-    apagarCultura:    apagar(Cultura,    'Cultura'),
-    apagarPlantio:    apagar(Plantio,    'Plantio'),
-    apagarTarefa:     apagar(Tarefa,     'Tarefa'),
-    apagarUsuario:    apagar(Usuario,    'Usuário'),
-    apagarVoluntario: apagar(Voluntario, 'Voluntário')
+    apagarCanteiro:   apagar(canteiroDAO,   'Canteiro'),
+    apagarColheita:   apagar(colheitaDAO,   'Colheita'),
+    apagarCultura:    apagar(culturaDAO,    'Cultura'),
+    apagarPlantio:    apagar(plantioDAO,    'Plantio'),
+    apagarTarefa:     apagar(tarefaDAO,     'Tarefa'),
+    apagarUsuario:    apagar(usuarioDAO,    'Usuário'),
+    apagarVoluntario: apagar(voluntarioDAO, 'Voluntário')
 }

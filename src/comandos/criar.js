@@ -1,8 +1,8 @@
-const { Canteiro, Colheita, Cultura, Plantio, Tarefa, Usuario, Voluntario } = require('../models');
+const { canteiroDAO, colheitaDAO, culturaDAO, plantioDAO, tarefaDAO, usuarioDAO, voluntarioDAO } = require('../dao'); 
 
-const criar = (Model, nome) => async (req, res) => {
+const criar = (dao, nome) => async (req, res) => {
     try {
-        const item = await Model.create(req.body);
+        const item = await dao.criar(req.body);
         return res.status(201).json({ mensagem: `${nome} criado com sucesso`, item });
     } catch (err) {
         return res.status(500).json({ erro: err.message });
@@ -10,11 +10,11 @@ const criar = (Model, nome) => async (req, res) => {
 };
 
 module.exports = {
-    criarCanteiro:   criar(Canteiro,   'Canteiro'),
-    criarColheita:   criar(Colheita,   'Colheita'),
-    criarCultura:    criar(Cultura,    'Cultura'),
-    criarPlantio:    criar(Plantio,    'Plantio'),
-    criarTarefa:     criar(Tarefa,     'Tarefa'),
-    criarUsuario:    criar(Usuario,    'Usuário'),
-    criarVoluntario: criar(Voluntario, 'Voluntário')
+    criarCanteiro:   criar(canteiroDAO,   'Canteiro'),
+    criarColheita:   criar(colheitaDAO,   'Colheita'),
+    criarCultura:    criar(culturaDAO,    'Cultura'),
+    criarPlantio:    criar(plantioDAO,    'Plantio'),
+    criarTarefa:     criar(tarefaDAO,     'Tarefa'),
+    criarUsuario:    criar(usuarioDAO,    'Usuário'),
+    criarVoluntario: criar(voluntarioDAO, 'Voluntário')
 }

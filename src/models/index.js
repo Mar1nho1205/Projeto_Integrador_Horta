@@ -7,28 +7,39 @@ const Usuario = require('./Usuario');
 const Voluntario = require('./Voluntario');
 
 Canteiro.hasMany(Plantio, {
-    foreignKey: { name: 'id_canteiro', allowNull: false }
+    foreignKey: { name: 'id_canteiro', allowNull: false },
+    onDelete: 'RESTRICT'
 });
 Plantio.belongsTo(Canteiro, {
-    foreignKey: { name: 'id_canteiro', allowNull: false }
+    foreignKey: { name: 'id_canteiro', allowNull: false },
+    onDelete: 'RESTRICT'
 });
 
 Cultura.hasMany(Plantio, {
-    foreignKey: { name: 'id_cultura', allowNull: false }
+    foreignKey: { name: 'id_cultura', allowNull: false },
+    onDelete: 'RESTRICT'
 });
 Plantio.belongsTo(Cultura, {
-    foreignKey: { name: 'id_cultura', allowNull: false }
+    foreignKey: { name: 'id_cultura', allowNull: false },
+    onDelete: 'RESTRICT'
 });
 
 Plantio.hasMany(Colheita, {
-    foreignKey: 'id_plantio'
+    foreignKey: {name: 'id_plantio', allowNull: false},
+    onDelete: 'RESTRICT'
+});
+Colheita.belongsTo(Plantio, {
+    foreignKey: { name: 'id_plantio', allowNull: false },
+    onDelete: 'RESTRICT'
 });
 
 Usuario.hasMany(Tarefa, {
-    foreignKey: { name: 'id_usuario', allowNull: false }
+    foreignKey: { name: 'id_usuario', allowNull: false },
+    onDelete: 'RESTRICT'
 });
 Tarefa.belongsTo(Usuario, {
-    foreignKey: { name: 'id_usuario', allowNull: false }
+    foreignKey: { name: 'id_usuario', allowNull: false },
+    onDelete: 'RESTRICT'
 });
 
 Voluntario.belongsToMany(Tarefa, {
