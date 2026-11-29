@@ -6,4 +6,8 @@
 
 25/11 - Jonatas - Claude - Criação do README.md
 
+27/11 - Marcello - Claude - Como utilizar SQLite no projeto - Orientações sobre SQLite. Também tive ajuda do Jonatas para entender a programação e pedi que verificassem se eu estava programando corretamente, mas com a restrição de não fornecer as respostas diretamente
+
 28/11 - Jonatas - Claude - Auxílio na criação dos DAOs, implementação do bcrypt para criação de hashs - Explicação de como funciona os DAOs e criação do CRUD básico para todas as entidades; como usar o bcrypt; arquivos de testes temporários para auxílio.
+
+28/11 - Marcello - Claude - Auxílio na nos relacionamentosm já que não tava entendendo muito bem - Explicando como fazia até como incrimentava nos models; e tbm com ajuda do jonatas para fazer algumas partes.
