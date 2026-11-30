@@ -17,7 +17,6 @@ Projeto Integrado do 4º Bimestre (2026) – Curso Técnico em Desenvolvimento d
 - Node.js
 - Express
 - SQLite (biblioteca `sqlite3`)
-- [Motor de templates / front-end definido com o professor de Programação Web]
 
 ## Como executar
 
@@ -25,24 +24,22 @@ Projeto Integrado do 4º Bimestre (2026) – Curso Técnico em Desenvolvimento d
 git clone https://github.com/Mar1nho1205/Projeto_Integrador_Horta.git
 cd Projeto_Integrador_Horta
 npm install
-node app.js
+npx nodemon src/app.js
 ```
 
-Depois, acesse `http://localhost:[porta]` no navegador.
-
-> Ajustem o comando e a porta conforme o arquivo principal do projeto.
-
-## Usuário de teste
-
-- E-mail: [preencher]
-- Senha: [preencher]
+Depois, acesse `http://localhost:3000` no navegador.
 
 ## Estrutura do repositório
 
 - `banco/` – DER, modelo lógico e scripts SQL de criação e povoamento
-- `diario/` – diário de bordo individual de cada integrante
-- `USO_DE_IA.md` – declaração de uso de ferramentas de IA
-- [demais pastas do código: descrevam o que cada uma contém]
+- `USO_DE_IA.md` – Declaração de uso de ferramentas de IA
+- `src` - Possui as seguintes pastas: `comandos`, `configBanco`, `dao`, `excecoes`, `models` e `rotas`
+- `comandos` - Possui o CRUD separado por operação
+- `configBanco` - Possui o database.js, arquivo de configuração do banco de dados
+- `dao` - Possui todos os Data Acess Objects, 1 para cada entidade e o index exportando todas
+- `excecoes` - Possui o index.js que contém 3 classes para tratar os respectivos erros: 404 not found, 400 bad request e 409 Conflict
+- `models` - Possui todos os modelos de todas as entidades do banco utilizando o DataTypes e possui o index.js fazendo todos os relacionamentos
+- `rotas` - Possui todas as rotas configuradas com o router
 
 ## Decisões de modelagem
 
