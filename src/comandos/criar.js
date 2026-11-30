@@ -5,7 +5,7 @@ const criar = (dao, nome) => async (req, res) => {
         const item = await dao.criar(req.body);
         return res.status(201).json({ mensagem: `${nome} criado com sucesso`, item });
     } catch (err) {
-        return res.status(500).json({ erro: err.message });
+        return res.status(err.status || 500).json({ erro: err.message });
     }
 };
 

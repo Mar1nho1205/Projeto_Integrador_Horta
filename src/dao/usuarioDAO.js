@@ -9,7 +9,7 @@ class UsuarioDAO extends BaseDAO {
 
     async criar(dados) {
         const senhaHash = await bcrypt.hash(dados.senha, 10);
-        return await Usuario.create({ ...dados, senha: senhaHash });
+        return await super.criar({ ...dados, senha: senhaHash });
     }
 
     async atualizar(id, dados) {

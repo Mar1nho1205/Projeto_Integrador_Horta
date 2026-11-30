@@ -6,7 +6,7 @@ const atualizar = (dao, nome) => async (req, res) => {
     
         return res.status(200).json({ mensagem: `${nome} foi atualizado com sucesso!`})
     } catch (error) {
-        return res.status(500).json({ erro: `Erro ao atualizar ${nome}`, detalhes: error.message })
+        return res.status(error.status || 500).json({ erro: `Erro ao atualizar ${nome}`, detalhes: error.message })
     }
 }
 

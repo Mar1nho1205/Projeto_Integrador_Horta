@@ -5,7 +5,7 @@ const listar = (dao, nome) => async (req, res) =>{
         const itens = await dao.listar();
         return res.status(200).json(itens)
     } catch (error) {
-        return res.status(500).json({ erro: `Erro ao listar ${nome}`, detalhes: error.message });
+        return res.status(error.status || 500).json({ erro: `Erro ao listar ${nome}`, detalhes: error.message });
     }
 }
 

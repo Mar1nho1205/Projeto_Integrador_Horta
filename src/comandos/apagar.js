@@ -5,7 +5,7 @@ const apagar = (dao, nome) => async (req, res) => {
         await dao.apagar(req.params.id);
         return res.status(200).json({ mensagem: `${nome} apagado com sucesso` });
     } catch (err) {
-        return res.status(500).json({ erro: err.message });
+        return res.status(err.status || 500).json({ erro: err.message });
     }
 };
 
