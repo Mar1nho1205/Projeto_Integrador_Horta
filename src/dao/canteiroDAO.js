@@ -6,14 +6,12 @@ class CanteiroDAO extends BaseDAO {
         super(Canteiro, 'Canteiro')
     }
 
-    async estaOcupado(idCanteiro) {
-        const plnatioAtivo = await Plantio.findOne ({
-            where: {
-                id_canteiro: idCanteiro,
-                status: 'ativo'
-            }
-        });
-        return !!plnatioAtivo;
+    async ocuparCanteiro(idCanteiro) {
+        return await this.atualizar(idCanteiro, { status: 'ocupado' });
+    }
+
+    async liberarCanteiro(idCanteiro) {
+        return await this.atualizar(idCanteiro, { status: 'ativo' });
     }
 }
 
