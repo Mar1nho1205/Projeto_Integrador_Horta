@@ -16,3 +16,5 @@
 
 
 29/11 - Jonatas - Claude - Ajuda para ligar os DAOs aos comandos, criar o BaseDAO com herança, revisar os relacionamentos dos models e montar um script de testes (teste-daos.js) - Explicações passo a passo, revisão do código que eu escrevi e o arquivo de testes.
+
+30/11 - Jonatas - Claude - Ajuda para criar as exceções (404, 400, 409) e o tratamento de erros nos DAOs, passo a passo - Explicações de cada parte, revisão do código que eu escrevi e o teste-daos.js (feito pela IA), que apliquei e rodei.
