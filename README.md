@@ -45,9 +45,8 @@ Depois, acesse `http://localhost:3000` no navegador.
 
 Cada decisão deve ser escrita pela equipe, em uma ou duas frases, com a justificativa.
 
-- **Como o sistema sabe que um canteiro está ocupado:** [preencher]
-- **Escala de voluntários:** a Escala não tem atributos próprios; o conflito de horário é verificado pela `Data_hora` exata da Tarefa. [complementar com a justificativa]
-- **Colheita final:** [explicar como a marcação na Colheita encerra o plantio e libera o canteiro]
-- **Tarefa e Canteiro (N:N):** [justificar por que uma tarefa pode abranger vários canteiros]
-- **Login:** [explicar quem faz login; Voluntário tem login ou não]
-- **Herança ou interface (POO):** [definir e justificar]
+- **Como o sistema sabe que um canteiro está ocupado:** Através de uma checagem no plantioDAO.js, ao criar um plantio, ele pega o id do canteiro e através de um método no canteiroDAO, ele troca o status de 'ativo' para 'ocupado'.
+- **Escala de voluntários:** a Escala não tem atributos próprios; o conflito de horário é verificado pela `Data_hora` exata da Tarefa.
+- **Colheita final:** Através de uma checagem no colheitaDAO.js que considera o atributo booleano 'ultima_colheita_check' e o id_plantio, uma vez que ambos são true, o plantio ganha o status de concluído e o canteiro de 'ativo'
+- **Tarefa e Canteiro (N:N):** Uma vez que são ambientes parecidos (canteiros de plantação), tarefas como irrigação, plantio, controle de insetos etc podem acontecer em 2 ou mais canteiros simultâneamente
+- **Herança ou interface (POO):** O projeto optou pelo uso de Herança (através da classe genérica BaseDAO) em vez de interfaces para centralizar o comportamento comum do CRUD (criar, listar, buscarPorId, atualizar, apagar) e o tratamento unificado de exceções, permitindo o reaproveitamento direto de código em todas as entidades específicas.
