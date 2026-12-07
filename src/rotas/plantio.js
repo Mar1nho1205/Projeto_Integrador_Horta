@@ -8,5 +8,6 @@ router.get   ('/',    listar.listarPlantio);
 router.post  ('/',    criar.criarPlantio);
 router.put   ('/:id', atualizar.atualizarPlantio);
 router.delete('/:id', apagar.apagarPlantio);
+router.patch ('/:id', corrigir.corrigirPlantio);
 
 module.exports = router;

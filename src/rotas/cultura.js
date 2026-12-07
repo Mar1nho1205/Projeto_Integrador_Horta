@@ -8,5 +8,6 @@ router.get   ('/',    listar.listarCultura);
 router.post  ('/',    criar.criarCultura);
 router.put   ('/:id', atualizar.atualizarCultura);
 router.delete('/:id', apagar.apagarCultura);
+router.patch ('/:id', corrigir.corrigirCultura);
 
 module.exports = router;

@@ -8,5 +8,6 @@ router.get   ('/',    listar.listarCanteiro);
 router.post  ('/',    criar.criarCanteiro);
 router.put   ('/:id', atualizar.atualizarCanteiro);
 router.delete('/:id', apagar.apagarCanteiro);
+router.ptach ('/:id', corrigir.corrrigirCanteiro)
 
 module.exports = router;

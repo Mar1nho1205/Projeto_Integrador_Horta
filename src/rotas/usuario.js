@@ -8,5 +8,6 @@ router.get   ('/',    listar.listarUsuario);
 router.post  ('/',    criar.criarUsuario);
 router.put   ('/:id', atualizar.atualizarUsuario);
 router.delete('/:id', apagar.apagarUsuario);
+router.patch ('/:id', corrigir.corrigirUsuario);
 
 module.exports = router;

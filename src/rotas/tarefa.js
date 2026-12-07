@@ -8,5 +8,6 @@ router.get   ('/',    listar.listarTarefa);
 router.post  ('/',    criar.criarTarefa);
 router.put   ('/:id', atualizar.atualizarTarefa);
 router.delete('/:id', apagar.apagarTarefa);
+router.patch ('/:id', corrigir.corrigirTarefa);
 
 module.exports = router;

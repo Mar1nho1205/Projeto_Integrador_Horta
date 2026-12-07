@@ -8,5 +8,6 @@ router.get   ('/',    listar.listarColheita);
 router.post  ('/',    criar.criarColheita);
 router.put   ('/:id', atualizar.atualizarColheita);
 router.delete('/:id', apagar.apagarColheita);
-
+router.patch ('/:id', corrigir.corrigirColheita);
+   
 module.exports = router;
