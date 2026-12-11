@@ -20,3 +20,5 @@
 30/11 - Jonatas - Claude - Ajuda para criar as exceções (404, 400, 409) e o tratamento de erros nos DAOs, passo a passo - Explicações de cada parte, revisão do código que eu escrevi e o teste-daos.js (feito pela IA), que apliquei e rodei.
 
 30/11 - Jonatas - Gemini - Ajuda para automatizar o status de Plantio e Canteiro a partir de colheita - Explicações de como funcionaria, sua implementação e um arquivo de testes para confirmar.
+
+11/12 - Roberth - claude - Auxilio na criação do patch
