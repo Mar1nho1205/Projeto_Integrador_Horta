@@ -29,6 +29,27 @@ class BaseDAO {
         });
     }
 
+    async atualizarParcial(id, dados) {
+    return this._executar('atualizarParcial', async () => {
+        const item = await this.buscarPorId(id);
+
+        if (!item) {
+            throw new NaoEncontradoError(this.nome, id);
+        }
+
+        // Só aceita campos que existem no model e nunca deixa mudar o id
+        const campos = Object.keys(dados).filter(
+            (campo) => campo !== 'id' && this.model.rawAttributes[campo] && dados[campo] !== undefined
+        );
+
+        if (campos.length === 0) {
+            throw new ValidacaoError("Nenhum campo válido informado para atualizar " + this.nome);
+        }
+
+        return await item.update(dados, { fields: campos });
+    });
+}
+
     async apagar(id) {
         return this._executar('apagar', async () => {
             const item = await this.buscarPorId(id);
