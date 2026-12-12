@@ -21,4 +21,4 @@
 
 30/11 - Jonatas - Gemini - Ajuda para automatizar o status de Plantio e Canteiro a partir de colheita - Explicações de como funcionaria, sua implementação e um arquivo de testes para confirmar.
 
-11/12 - Roberth - claude - Auxilio na criação do patch
+11/12 - Roberth - claude - Auxílio na criação do patch, na atualização dos arquivos das rotas e no usuarioDAO
