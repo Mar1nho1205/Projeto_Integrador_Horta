@@ -21,6 +21,16 @@ class UsuarioDAO extends BaseDAO {
 
         return await super.atualizar(id, dadosNovos);
     }
+    
+    async atualizarParcial(id, dados) {
+    let dadosNovos = dados;
+
+    if (dados.senha) {
+        dadosNovos = { ...dados, senha: await bcrypt.hash(dados.senha, 10) };
+    }
+
+    return await super.atualizarParcial(id, dadosNovos);
+}
 }
 
 module.exports = new UsuarioDAO();
